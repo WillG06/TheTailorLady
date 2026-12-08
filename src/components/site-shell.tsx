@@ -80,7 +80,7 @@ export function SiteFooter() {
               shaped around the person who will wear them.
             </p>
             <a
-              href="#"
+              href="https://thetailorlady.co.uk"
               aria-label="Instagram profile placeholder"
               className="mt-7 inline-flex min-h-11 items-center gap-2.5 rounded-full border border-accent/40 px-5 text-sm text-primary-foreground transition-colors duration-300 hover:border-accent hover:bg-accent/15"
             >
